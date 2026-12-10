@@ -1,7 +1,7 @@
 {
   "name": "AdSetQDLAdapter",
-  "version": "2.0.1.3",
-  "summary": "AdSetQDL iOS SDK 渠道适配器",
+  "version": "2.0.1.4",
+  "summary": "iOS 适配器",
   "homepage": "https://github.com/OSETSDK/AdSetQDLAdapter",
   "license": {
     "type": "MIT",
@@ -12,7 +12,7 @@
   },
   "source": {
     "git": "https://github.com/OSETSDK/AdSetQDLAdapter.git",
-    "tag": "2.0.1.3"
+    "tag": "2.0.1.4"
   },
   "platforms": {
     "ios": "12.0"
@@ -27,7 +27,7 @@
       ">= 7.0.4.1"
     ],
     "AdSetQDLAdSDK": [
-      "= 1.9.5.2"
+      "= 1.9.5.3"
     ]
   },
   "user_target_xcconfig": {

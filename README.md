@@ -2,10 +2,10 @@
 
 ## 接入
 
-应用最低支持 iOS 12。适配器依赖 `OSETCoreAd >= 7.0.4.1` 和 `AdSetQDLAdSDK = 1.9.5.2`。
+应用最低支持 iOS 12。适配器依赖 `OSETCoreAd >= 7.0.4.1` 和 `AdSetQDLAdSDK = 1.9.5.3`。
 
 ```ruby
-pod 'AdSetQDLAdapter', '2.0.1.3'
+pod 'AdSetQDLAdapter', '2.0.1.4'
 ```
 
 如果应用的其他依赖已包含与 `AdSetQDLAdSDK` 同名的 Objective-C 类，请只保留一套实现，避免类冲突。应用的 `Info.plist` 需要设置 `CFBundleShortVersionString` 和 `CFBundleVersion`。
