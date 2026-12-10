@@ -8,7 +8,7 @@
 pod 'AdSetQDLAdapter', '2.0.1.2'
 ```
 
-`AdSetQDLAdSDK` 与 `QuMengAdSDK` 包含同名 Objective-C 类，同一应用只能集成其中一套。应用的 `Info.plist` 需要设置 `CFBundleShortVersionString` 和 `CFBundleVersion`。
+L 渠道 SDK 的不同分发版本包含同名 Objective-C 类。如果应用已通过其他依赖集成 L 渠道 SDK，需要与 `AdSetQDLAdSDK` 二选一，避免类冲突。应用的 `Info.plist` 需要设置 `CFBundleShortVersionString` 和 `CFBundleVersion`。
 
 提供开屏、插屏、激励视频、Banner、模板信息流和自渲染信息流适配。此版本暂停提供 S2S 竞价 token，普通广告请求使用原有加载入口。
 
